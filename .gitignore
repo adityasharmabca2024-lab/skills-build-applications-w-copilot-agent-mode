@@ -4,10 +4,12 @@
 venv
 
 # octofit tracker app
-# octfit-tracker
+octofit-tracker/backend/venv/
+octofit-tracker/backend/octofit_tracker/db.sqlite3
 
 # React node_modules
 node_modules
+octofit-tracker/frontend/node_modules/
 /.pnp
 .pnp.js
 
@@ -16,6 +18,7 @@ node_modules
 
 # production
 /build
+octofit-tracker/frontend/build/
 
 # misc
 .DS_Store
